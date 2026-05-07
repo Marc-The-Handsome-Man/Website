@@ -1,0 +1,167 @@
+video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1; /*  controls the positioning of elements on the page */
+}
+
+body {
+    background-color: #1c7d75;
+    color: #fff;
+    font-family: 'Minecraftia', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    image-rendering: pixelated;
+}
+
+/* header */
+header {
+    background-color: #14504BCC; 
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* logo */
+.header-logo {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.logo {
+    font-size: 40px;
+    font-weight: bold;
+    color: #74beb8;
+    text-shadow: 1px 1px 5px #00000080;
+    margin-left: 10px;
+    white-space: nowrap;
+}
+
+/* nav */
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    position: relative;
+    transition: color 0.3s;
+    white-space: nowrap;
+}
+
+nav a::after {
+    content: '';
+    display: block;
+    height: 2px;
+    width: 0;
+    background: #74beb8;
+    transition: width 0.3s;
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+nav a:hover {
+    color: #55ffff;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* container */
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 20px;
+}
+
+/* item card */
+.section {
+    background-color: #14504b;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px #00000080; 
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.section:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 30px #000000B3;
+}
+
+/* image */
+.section img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    background-color: #0f3d3a;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* text */
+.section h2 {
+    margin-top: 10px;
+    font-size: 1.5em;
+}
+
+.section:hover h2 {
+    color: #55ffff;
+}
+
+/* button */
+.buy-button {
+    background-color: #4CAF50;
+    color: white;
+    font-size: 1em;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    transition: 0.3s;
+    font-family: 'Minecraftia', Arial, sans-serif;
+}
+
+.buy-button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+/* price */
+.price {
+    font-size: 1.2em;
+    color: #55ffff;
+    margin-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.diamond-icon {
+    width: 16px;
+    height: 16px;
+    max-width: 16px;
+    max-height: 16px;
+}
